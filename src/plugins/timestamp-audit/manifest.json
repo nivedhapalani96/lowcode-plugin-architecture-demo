@@ -1,0 +1,10 @@
+{
+  "name": "timestamp-audit",
+  "version": "1.0.0",
+  "description": "Sets createdAt/updatedAt timestamps on records.",
+  "entry": "./index.js",
+  "hooks": ["beforeSave"],
+  "capabilities": {
+    "writeRecord": true
+  }
+}

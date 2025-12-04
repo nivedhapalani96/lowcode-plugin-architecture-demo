@@ -1,0 +1,22 @@
+{
+  "name": "lowcode-plugin-architecture-demo",
+  "version": "1.0.0",
+  "description": "Demo of a modular plugin architecture for low-code platforms using Node.js.",
+  "main": "src/core/index.js",
+  "scripts": {
+    "demo": "node examples/demo.js",
+    "list:plugins": "node examples/list-plugins.js"
+  },
+  "keywords": [
+    "plugins",
+    "architecture",
+    "low-code",
+    "platform",
+    "nodejs"
+  ],
+  "author": "nivedhapalani96",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+  }
+}

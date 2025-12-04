@@ -1,0 +1,11 @@
+{
+  "name": "computed-total",
+  "version": "1.0.0",
+  "description": "Adds a computed `total` field based on `price * quantity`.",
+  "entry": "./index.js",
+  "hooks": ["beforeSave"],
+  "capabilities": {
+    "readRecord": true,
+    "writeRecord": true
+  }
+}
