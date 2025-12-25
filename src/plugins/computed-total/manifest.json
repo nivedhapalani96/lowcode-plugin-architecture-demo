@@ -4,6 +4,7 @@
   "description": "Adds a computed `total` field based on `price * quantity`.",
   "entry": "./index.js",
   "hooks": ["beforeSave"],
+  "priority": 50,
   "capabilities": {
     "readRecord": true,
     "writeRecord": true

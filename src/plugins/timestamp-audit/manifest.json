@@ -4,6 +4,7 @@
   "description": "Sets createdAt/updatedAt timestamps on records.",
   "entry": "./index.js",
   "hooks": ["beforeSave"],
+  "priority": 100,
   "capabilities": {
     "writeRecord": true
   }

@@ -1,22 +1,40 @@
 {
   "name": "lowcode-plugin-architecture-demo",
-  "version": "1.0.0",
-  "description": "Demo of a modular plugin architecture for low-code platforms using Node.js.",
+  "version": "2.0.0",
+  "description": "Enterprise-grade modular plugin architecture for low-code platforms with dependency management, lifecycle tracking, and comprehensive error handling.",
   "main": "src/core/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "demo": "node examples/demo.js",
-    "list:plugins": "node examples/list-plugins.js"
+    "list:plugins": "node examples/list-plugins.js",
+    "start": "npm run demo"
   },
   "keywords": [
     "plugins",
-    "architecture",
+    "plugin-system",
+    "plugin-architecture",
     "low-code",
     "platform",
-    "nodejs"
+    "extensibility",
+    "event-bus",
+    "hook-system",
+    "dependency-management",
+    "nodejs",
+    "enterprise"
   ],
   "author": "nivedhapalani96",
   "license": "MIT",
-  "type": "module",
-  "dependencies": {
-  }
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nivedhapalani96/lowcode-plugin-architecture-demo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nivedhapalani96/lowcode-plugin-architecture-demo/issues"
+  },
+  "homepage": "https://github.com/nivedhapalani96/lowcode-plugin-architecture-demo#readme",
+  "dependencies": {},
+  "devDependencies": {}
 }
